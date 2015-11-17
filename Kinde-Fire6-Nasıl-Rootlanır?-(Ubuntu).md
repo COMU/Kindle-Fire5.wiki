@@ -26,7 +26,7 @@ Google Play uygulamasını eklerken:
 
 [Buradan](http://rootjunkysdl.com/getdownload.php?file=Amazon%20Fire%205th%20gen/Amazon-Fire-5th-Gen-Install-Play-Store.zip) uygulama dosyasını indirmeliyiz ve sıkıştırılmış halinden çıkartmalıyız.
 
-"$cd Amazon-Fire-5th-Gen-Install-Play-Store" diyerek dosya içine girip aşağıdaki komutları vermeliyiz:
+"$cd Amazon-Fire-5th-Gen-Install-Play-Store" diyerek dizin içine girip aşağıdaki komutları vermeliyiz:
 
 $adb install com.google.android.gms-6.6.03_\(1681564-036\)-6603036-minAPI9.apk
 
