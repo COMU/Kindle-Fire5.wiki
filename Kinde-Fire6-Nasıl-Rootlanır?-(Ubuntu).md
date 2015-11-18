@@ -24,7 +24,7 @@ Tableti bilgisayara bağladıktan sonra "$adb devices" komutunu verdiğimizde ay
 
 Google Play uygulamasını eklerken:
 
-[Buradan](http://rootjunkysdl.com/getdownload.php?file=Amazon%20Fire%205th%20gen/Amazon-Fire-5th-Gen-Install-Play-Store.zip) uygulama dosyasını indirmeliyiz ve sıkıştırılmış halinden çıkartmalıyız.
+[Buradan](https://drive.google.com/file/d/0B__N7bqwXMQpOXhTRTlYUnlzdjg/view?usp=sharing) uygulama dosyasını indirmeliyiz ve sıkıştırılmış halinden çıkartmalıyız.
 
 "$cd Amazon-Fire-5th-Gen-Install-Play-Store" diyerek dizin içine girip aşağıdaki komutları vermeliyiz:
 
