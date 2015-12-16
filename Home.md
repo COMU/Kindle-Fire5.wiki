@@ -1,1 +1,1 @@
-Welcome to the Kindle-Fire6 wiki!
+Welcome to the Kindle-Fire5 wiki!
