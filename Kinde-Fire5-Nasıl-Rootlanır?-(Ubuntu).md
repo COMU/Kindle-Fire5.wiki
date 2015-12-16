@@ -1,12 +1,12 @@
 Root işlemine başlamadan önce bu linkten "[root_fire_5thGen_2015.zip](https://www.androidfilehost.com/?fid=24052804347852013)" dosyasını indirmeli ve sıkıştırılmış halinden çıkartmalıyız.
 
-![kinde_fire_tree](https://github.com/COMU/Kindle-Fire6/blob/master/png-wiki/kindle_fire_tree.png)
+![kinde_fire_tree](https://github.com/COMU/Kindle-Fire5/blob/master/png-wiki/kindle_fire_tree.png)
 
 Tabletten Settings>Devices Options diyip, Serial Number kısmına birkaç kez tıklayarak "Developer Options" kısmını görünür hale getirmeliyiz.
 
 Developer Options da "Enable ADB" seçeneğinin aktif olduğundan emin olmalıyız. 
 
-![adb](https://github.com/COMU/Kindle-Fire6/blob/master/png-wiki/adb.png)
+![adb](https://github.com/COMU/Kindle-Fire5/blob/master/png-wiki/adb.png)
 
 Gerekli paketler:
 
@@ -16,14 +16,14 @@ Tableti bilgisayara bağladıktan sonra
     "$adb devices"
 komutunu verdiğimizde aygıt görünüyor olmalı.
 
-![devices](https://github.com/COMU/Kindle-Fire6/blob/master/png-wiki/devices.png)
+![devices](https://github.com/COMU/Kindle-Fire5/blob/master/png-wiki/devices.png)
 
 İndirdiğimiz dosyada bize gereken sadece sh betiği olan fire_root.sh dosyası.
 
     "$sh fire_root.sh"
 dediğimizde hızlıca rootlama işlemi başlıyor. Tablet yeniden başladığında "SuperSU" görünüyor olmalı.
 
-![superSU](https://github.com/COMU/Kindle-Fire6/blob/master/png-wiki/superSU.png)
+![superSU](https://github.com/COMU/Kindle-Fire5/blob/master/png-wiki/superSU.png)
 
 Google Play uygulamasını eklerken:
 
@@ -48,4 +48,4 @@ diyerek dizin içine girip aşağıdaki komutları vermeliyiz:
 
 Bu işlemler sonunda Google Play tablette kullanılabiliyor olmalı.
 
-![play-store](https://github.com/COMU/Kindle-Fire6/blob/master/png-wiki/play-store.png)
+![play-store](https://github.com/COMU/Kindle-Fire5/blob/master/png-wiki/play-store.png)
