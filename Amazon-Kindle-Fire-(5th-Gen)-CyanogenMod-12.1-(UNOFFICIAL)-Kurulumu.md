@@ -11,7 +11,7 @@ Kuruluma başlamadan önce şu dosyaları indirmiş olmamız gerekiyor:
 [Open Gapps](http://opengapps.org/) (Arm -> 5.1 -> Pico indirilmeli)
 
 
-![ls](https://github.com/COMU/Kindle-Fire6/blob/master/png-wiki/ls.png)
+![ls](https://github.com/COMU/Kindle-Fire5/blob/master/png-wiki/ls.png)
 
 
 Dosyaları indirdikten sonra CM Rom'u , SU'yu ve Gapps'i tabletin dahili belleğine kopyalıyoruz.
@@ -21,13 +21,13 @@ Dosyaları kopyaladıktan sonra terminali açıp
     $adb devices
 
 komutunu çalıştırmalı ve tabletin erişilebilir olduğundan emin olmalıyız.
-![adb-dev](https://github.com/COMU/Kindle-Fire6/blob/master/png-wiki/adb-dev.png)
+![adb-dev](https://github.com/COMU/Kindle-Fire5/blob/master/png-wiki/adb-dev.png)
 
 
 Eğer tabletin seri numarası ve yanında device yazısını görüyorsak 
     $adb reboot bootloader
 komutunu çalıştırıyoruz. 
-![bootloader](https://github.com/COMU/Kindle-Fire6/blob/master/png-wiki/bootloader.png)
+![bootloader](https://github.com/COMU/Kindle-Fire5/blob/master/png-wiki/bootloader.png)
 
 Tablet yeniden başlatılmalı ve ekranda 'fastboot mode' yazmalı.
 
@@ -38,12 +38,12 @@ recovery'i tabletten flashlayamıyoruz, bu yuzden
     $fastboot boot TWRP_Fire_2.8.7.0.img 
 
 komutunu çalıştırarak tableti TWRP(Team Win Recovery Project) ile başlatıyoruz.
-![fastboot](https://github.com/COMU/Kindle-Fire6/blob/master/png-wiki/fastboot.png)
+![fastboot](https://github.com/COMU/Kindle-Fire5/blob/master/png-wiki/fastboot.png)
 
 Bundan sonrasına tablette devam edeceğiz.
 
 
-![twrp](https://github.com/COMU/Kindle-Fire6/blob/master/png-wiki/twrp.png)
+![twrp](https://github.com/COMU/Kindle-Fire5/blob/master/png-wiki/twrp.png)
 
 Tablet açıldığında böyle bir ekranla karşılaşmalıyız.
 
