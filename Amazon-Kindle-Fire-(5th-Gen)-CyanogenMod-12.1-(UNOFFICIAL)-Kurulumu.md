@@ -1,3 +1,5 @@
+**FIRE OS 5.1.1'den önceki versiyonlar için geçerli**
+
 Aşağıdakileri uygulamadan önce geliştirici seçeneklerinden usb debugging'in (enable adb) aktif olduğundan emin olmak gerek.
 
 Kuruluma başlamadan önce şu dosyaları indirmiş olmamız gerekiyor:
